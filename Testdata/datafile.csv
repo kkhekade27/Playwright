@@ -1,0 +1,7 @@
+Username,Password,TestResult
+standard_user,secret_sauce,Pass
+locked_out_user,secret_sauce,Pass
+problem_user,secret_sauce,Pass
+performance_glitch_user,secret_sauce,Pass
+error_user,secret_sauce,Pass
+visual_user,secret_sauce,Pass
